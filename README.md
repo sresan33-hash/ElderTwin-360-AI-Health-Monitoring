@@ -96,6 +96,10 @@ The proposed sensing, signal-processing and AI functionalities represent the int
 
 Elderly Healthcare, Digital Health, Biomedical Sensors, Photoplethysmography, PPG, Health Monitoring, Biomedical Signal Processing, Preventive Healthcare, AI in Healthcare, Wearable Technology.
 
+## 10. Project Resources
+
+- [System Architecture](architecture.md)
+- [Original Project Presentation](ELDER%20TWIN%20360.pptx)
 ---
 
 *Original academic project: 2025. GitHub documentation published: December 2026.*
